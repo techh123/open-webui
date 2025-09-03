@@ -1,33 +1,38 @@
-Copyright (c) 2023-2025 Timothy Jaeryang Baek (Open WebUI)
-All rights reserved.
+Permissive License with Branding Restriction (PLBR)
 
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions are met:
+Copyright (c) 2025 [Your Name or Organization]
 
-1. Redistributions of source code must retain the above copyright notice, this
-   list of conditions and the following disclaimer.
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
-2. Redistributions in binary form must reproduce the above copyright notice,
-   this list of conditions and the following disclaimer in the documentation
-   and/or other materials provided with the distribution.
+1. Branding & Trademarks.
+   a. This license does NOT grant permission to use the original project name, logo, trademarks, service marks, domain names, or other distinctive brand identifiers (collectively, "Branding") of the original authors in any advertising, marketing, press releases, app store listings, user interfaces, or other promotional materials.
+   b. You MAY rebrand, white‑label, and redistribute modified or unmodified versions of the Software under a different name and with different visual identity, provided you remove the original Branding from user‑facing materials.
+   c. You MUST NOT imply endorsement by, partnership with, or sponsorship from the original authors without prior written permission.
+   d. Any references to the original project in documentation or notices must be purely descriptive (e.g., "Forked from the Open WebUI project") and not presented as endorsement.
 
-3. Neither the name of the copyright holder nor the names of its
-   contributors may be used to endorse or promote products derived from
-   this software without specific prior written permission.
+2. Notices.
+   a. The above copyright notice and this permission notice (excluding section 1 if you are distributing only compiled/transpiled output where including it is impractical) shall be included in all substantial copies or distributions of the Software or significant portions thereof.
+   b. You may add your own copyright notices alongside the original.
 
-4. Notwithstanding any other provision of this License, and as a material condition of the rights granted herein, licensees are strictly prohibited from altering, removing, obscuring, or replacing any "Open WebUI" branding, including but not limited to the name, logo, or any visual, textual, or symbolic identifiers that distinguish the software and its interfaces, in any deployment or distribution, regardless of the number of users, except as explicitly set forth in Clauses 5 and 6 below.
+3. No Use of Contributor Identity. Names of individual contributors may not be used to endorse or promote products derived from this Software without specific prior written permission.
 
-5. The branding restriction enumerated in Clause 4 shall not apply in the following limited circumstances: (i) deployments or distributions where the total number of end users (defined as individual natural persons with direct access to the application) does not exceed fifty (50) within any rolling thirty (30) day period; (ii) cases in which the licensee is an official contributor to the codebase—with a substantive code change successfully merged into the main branch of the official codebase maintained by the copyright holder—who has obtained specific prior written permission for branding adjustment from the copyright holder; or (iii) where the licensee has obtained a duly executed enterprise license expressly permitting such modification. For all other cases, any removal or alteration of the "Open WebUI" branding shall constitute a material breach of license.
+4. Patent Grant. Subject to the terms and conditions of this License, each contributor hereby grants to you a perpetual, worldwide, non‑exclusive, no‑charge, royalty‑free, irrevocable license to make, have made, use, offer to sell, sell, import, and otherwise transfer the Software, where such license applies only to those patent claims licensable by such contributor that are necessarily infringed by their contribution(s) alone or by combination of their contribution(s) with the Software to which the contribution(s) was submitted.
 
-6. All code, modifications, or derivative works incorporated into this project prior to the incorporation of this branding clause remain licensed under the BSD 3-Clause License, and prior contributors retain all BSD-3 rights therein; if any such contributor requests the removal of their BSD-3-licensed code, the copyright holder will do so, and any replacement code will be licensed under the project's primary license then in effect. By contributing after this clause's adoption, you agree to the project's Contributor License Agreement (CLA) and to these updated terms for all new contributions.
+5. No Trademark License. Except for the limited descriptive reference permitted in 1(d), this License does not grant permission to use any trademarks, trade names, or logos of the contributors.
 
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
-AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
-IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
-FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
-DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
-SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
-CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
-OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+6. Disclaimer of Warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF TITLE, NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR A PARTICULAR PURPOSE. YOU ARE SOLELY RESPONSIBLE FOR DETERMINING THE APPROPRIATENESS OF USING OR REDISTRIBUTING THE SOFTWARE AND ASSUME ANY RISKS ASSOCIATED WITH YOUR EXERCISE OF PERMISSIONS UNDER THIS LICENSE.
+
+7. Limitation of Liability. IN NO EVENT AND UNDER NO LEGAL THEORY, WHETHER IN TORT (INCLUDING NEGLIGENCE), CONTRACT, OR OTHERWISE, UNLESS REQUIRED BY APPLICABLE LAW (SUCH AS DELIBERATE AND GROSSLY NEGLIGENT ACTS) OR AGREED TO IN WRITING, SHALL ANY CONTRIBUTOR BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES OF ANY CHARACTER ARISING AS A RESULT OF THIS LICENSE OR THE USE OF THE SOFTWARE (INCLUDING BUT NOT LIMITED TO DAMAGES FOR LOSS OF GOODWILL, WORK STOPPAGE, COMPUTER FAILURE OR MALFUNCTION, OR ANY AND ALL OTHER COMMERCIAL DAMAGES OR LOSSES), EVEN IF SUCH CONTRIBUTOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+8. Termination. This license and the rights granted hereunder will terminate automatically if you fail to comply with any material term (including the Branding restrictions). Upon termination, you must cease using the Branding and discontinue distribution of non-compliant copies; however, your license to copies properly received prior to termination remains in effect.
+
+9. Severability. If any provision of this License is held unenforceable, such provision shall be reformed only to the extent necessary to make it enforceable, and the remainder shall continue in full force and effect.
+
+10. Governing Law. This License shall be governed by and construed in accordance with the laws applicable in your jurisdiction absent conflict-of-law principles, unless superseded by applicable international intellectual property treaties.
+
+END OF TERMS
+
+Implementation Notes (remove this section before final adoption):
+- Replace [Your Name or Organization] with the correct rights holder.
+- If you have registered trademarks, list them explicitly in Section 1(a) for added clarity.
+- You may delete Sections 4 and/or 10 if you prefer a shorter form.

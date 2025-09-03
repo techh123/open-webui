@@ -1,6 +1,6 @@
 {
-  "name": "Open WebUI",
-  "short_name": "WebUI",
+  "name": "DeepSeek Console",
+  "short_name": "DeepSeek Console",
   "icons": [
     {
       "src": "/static/web-app-manifest-192x192.png",
